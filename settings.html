@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Show Checklists Settings</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://p.trellocdn.com/power-up.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="settings-view" class="view">
+      <h2>Show Checklists Settings</h2>
+      
+      <div class="settings-section">
+        <h3>User settings for front of the card</h3>
+        
+        <div class="setting-group">
+          <label>Show checklists:</label>
+          <select id="show-checklists">
+            <option value="all">Show all</option>
+            <option value="complete">Show all complete checklists</option>
+            <option value="incomplete-1">1 incomplete checklist(s)</option>
+            <option value="incomplete-2">2 incomplete checklist(s)</option>
+            <option value="incomplete-3">3 incomplete checklist(s)</option>
+            <option value="incomplete-4">4 incomplete checklist(s)</option>
+            <option value="incomplete-5">5 incomplete checklist(s)</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-checklist-title"> Show checklist title (name)
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label>Complete color:</label>
+          <select id="complete-color">
+            <option value="transparent">transparent</option>
+            <option value="blue">blue</option>
+            <option value="green">green</option>
+            <option value="light-gray">light-gray</option>
+            <option value="lime">lime</option>
+            <option value="orange">orange</option>
+            <option value="pink">pink</option>
+            <option value="purple">purple</option>
+            <option value="red">red</option>
+            <option value="sky">sky</option>
+            <option value="yellow">yellow</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>Incomplete color:</label>
+          <select id="incomplete-color">
+            <option value="transparent">transparent</option>
+            <option value="blue">blue</option>
+            <option value="green">green</option>
+            <option value="light-gray">light-gray</option>
+            <option value="lime">lime</option>
+            <option value="orange">orange</option>
+            <option value="pink">pink</option>
+            <option value="purple">purple</option>
+            <option value="red">red</option>
+            <option value="sky">sky</option>
+            <option value="yellow">yellow</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-title-newline"> Show title in a new line
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label>Show checklist progress:</label>
+          <select id="show-progress">
+            <option value="none">Don't show</option>
+            <option value="count">Number of items</option>
+            <option value="percent">% complete</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3>Checklist item options</h3>
+        
+        <div class="setting-group">
+          <label>Show items:</label>
+          <select id="show-items">
+            <option value="all">Show all</option>
+            <option value="complete">Show all complete items</option>
+            <option value="incomplete-1">1 incomplete item(s)</option>
+            <option value="incomplete-2">2 incomplete item(s)</option>
+            <option value="incomplete-3">3 incomplete item(s)</option>
+            <option value="incomplete-4">4 incomplete item(s)</option>
+            <option value="incomplete-5">5 incomplete item(s)</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>Complete color:</label>
+          <select id="item-complete-color">
+            <option value="transparent">transparent</option>
+            <option value="blue">blue</option>
+            <option value="green">green</option>
+            <option value="light-gray">light-gray</option>
+            <option value="lime">lime</option>
+            <option value="orange">orange</option>
+            <option value="pink">pink</option>
+            <option value="purple">purple</option>
+            <option value="red">red</option>
+            <option value="sky">sky</option>
+            <option value="yellow">yellow</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>Incomplete color:</label>
+          <select id="item-incomplete-color">
+            <option value="transparent">transparent</option>
+            <option value="blue">blue</option>
+            <option value="green">green</option>
+            <option value="light-gray">light-gray</option>
+            <option value="lime">lime</option>
+            <option value="orange">orange</option>
+            <option value="pink">pink</option>
+            <option value="purple">purple</option>
+            <option value="red">red</option>
+            <option value="sky">sky</option>
+            <option value="yellow">yellow</option>
+          </select>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-due-date"> Show due date
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-item-newline"> Show item in a new line
+          </label>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3>Assignment options</h3>
+        
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-assigned-icon"> Show icon when checklist item is assigned to me 🧑
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-only-assigned-items"> Show only checklist items assigned to me
+          </label>
+        </div>
+
+        <div class="setting-group">
+          <label>
+            <input type="checkbox" id="show-only-assigned-cards"> Show checklist only on cards assigned to me
+          </label>
+        </div>
+      </div>
+
+      <button id="save-settings" class="save-button">Save Settings</button>
+    </div>
+  </div>
+
+  <script src="settings.js?v=2"></script>
+</body>
+</html>
+

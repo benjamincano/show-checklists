@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: #f4f5f7;
+  color: #172b4d;
+  padding: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.view {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #172b4d;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 20px 0 15px 0;
+  color: #172b4d;
+  border-bottom: 2px solid #dfe1e6;
+  padding-bottom: 8px;
+}
+
+.settings-section {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.setting-group {
+  margin-bottom: 15px;
+}
+
+.setting-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #172b4d;
+}
+
+.setting-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #dfe1e6;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  color: #172b4d;
+  cursor: pointer;
+}
+
+.setting-group select:hover {
+  border-color: #0052cc;
+}
+
+.setting-group select:focus {
+  outline: none;
+  border-color: #0052cc;
+  box-shadow: 0 0 0 2px rgba(0, 82, 204, 0.1);
+}
+
+.setting-group input[type="checkbox"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.save-button {
+  background: #0052cc;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+  transition: background 0.2s;
+}
+
+.save-button:hover {
+  background: #0065ff;
+}
+
+.save-button:active {
+  background: #004499;
+}
+
+/* Checklist badge styles */
+.checklist-badge {
+  display: inline-block;
+  margin: 2px 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.checklist-title {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.checklist-item {
+  display: inline-block;
+  margin: 2px 4px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.checklist-progress {
+  margin-left: 4px;
+  opacity: 0.8;
+}
+
+.assigned-icon {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+/* Color classes */
+.color-transparent {
+  background: transparent;
+}
+
+.color-blue {
+  background: #0079bf;
+  color: white;
+}
+
+.color-green {
+  background: #70b500;
+  color: white;
+}
+
+.color-light-gray {
+  background: #b3bac5;
+  color: #172b4d;
+}
+
+.color-lime {
+  background: #51e898;
+  color: #172b4d;
+}
+
+.color-orange {
+  background: #ff9f1a;
+  color: white;
+}
+
+.color-pink {
+  background: #ff78cb;
+  color: white;
+}
+
+.color-purple {
+  background: #c377e0;
+  color: white;
+}
+
+.color-red {
+  background: #eb5a46;
+  color: white;
+}
+
+.color-sky {
+  background: #00c2e0;
+  color: white;
+}
+
+.color-yellow {
+  background: #f2d600;
+  color: #172b4d;
+}
+

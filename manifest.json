@@ -1,0 +1,29 @@
+{
+  "name": "Show Checklists",
+  "id": "show-checklists-powerup",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "capabilities": [
+    "card-badges",
+    "card-detail-badges",
+    "board-buttons",
+    "authorization-status"
+  ],
+  "connectors": {
+    "iframe": {
+      "url": "https://trello.artitus.com/show-checklists/index.html"
+    }
+  },
+  "details": {
+    "name": "Show Checklists",
+    "description": "Display checklists on the front of cards with customizable settings",
+    "icon": {
+      "url": "https://trello.artitus.com/show-checklists/icon.png"
+    }
+  },
+  "scopes": [
+    "read",
+    "write"
+  ]
+}
+
